@@ -1,0 +1,343 @@
+{
+  "language": "ASL",
+  "version": "1.0.0",
+  "description": "American Sign Language Animation Database",
+  "gestures": {
+    "hello": {
+      "id": "hello_asl",
+      "category": "greeting",
+      "description": "Wave hello",
+      "duration": 1500,
+      "hand": "right",
+      "keyframes": [
+        {
+          "time": 0,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "open"
+          }
+        },
+        {
+          "time": 750,
+          "positions": {
+            "wrist": [0, 0.1, 0],
+            "fingers": "open"
+          }
+        },
+        {
+          "time": 1500,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "open"
+          }
+        }
+      ]
+    },
+    "thank_you": {
+      "id": "thank_you_asl",
+      "category": "polite",
+      "description": "Express gratitude",
+      "duration": 2000,
+      "hand": "right",
+      "keyframes": [
+        {
+          "time": 0,
+          "positions": {
+            "wrist": [0.1, 0, 0],
+            "fingers": "open"
+          }
+        },
+        {
+          "time": 1000,
+          "positions": {
+            "wrist": [-0.1, 0.1, 0],
+            "fingers": "open"
+          }
+        },
+        {
+          "time": 2000,
+          "positions": {
+            "wrist": [-0.1, 0.1, 0],
+            "fingers": "open"
+          }
+        }
+      ]
+    },
+    "peace": {
+      "id": "peace_asl",
+      "category": "concept",
+      "description": "Peace sign",
+      "duration": 1200,
+      "hand": "right",
+      "keyframes": [
+        {
+          "time": 0,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "peace"
+          }
+        },
+        {
+          "time": 1200,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "peace"
+          }
+        }
+      ]
+    },
+    "yes": {
+      "id": "yes_asl",
+      "category": "basic",
+      "description": "Affirmative",
+      "duration": 800,
+      "hand": "right",
+      "keyframes": [
+        {
+          "time": 0,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "fist"
+          }
+        },
+        {
+          "time": 400,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "fist"
+          }
+        },
+        {
+          "time": 800,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "fist"
+          }
+        }
+      ]
+    },
+    "no": {
+      "id": "no_asl",
+      "category": "basic",
+      "description": "Negative",
+      "duration": 800,
+      "hand": "right",
+      "keyframes": [
+        {
+          "time": 0,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "index_middle_cross"
+          }
+        },
+        {
+          "time": 400,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "index_middle_cross"
+          }
+        },
+        {
+          "time": 800,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "index_middle_cross"
+          }
+        }
+      ]
+    },
+    "love": {
+      "id": "love_asl",
+      "category": "emotion",
+      "description": "I love you",
+      "duration": 1500,
+      "hand": "right",
+      "keyframes": [
+        {
+          "time": 0,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "iloveyou"
+          }
+        },
+        {
+          "time": 1500,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "iloveyou"
+          }
+        }
+      ]
+    },
+    "friend": {
+      "id": "friend_asl",
+      "category": "relationship",
+      "description": "Friend",
+      "duration": 1500,
+      "hand": "both",
+      "keyframes": [
+        {
+          "time": 0,
+          "positions": {
+            "leftWrist": [-0.4, 0, 0],
+            "rightWrist": [0.4, 0, 0],
+            "fingers": "hook"
+          }
+        },
+        {
+          "time": 750,
+          "positions": {
+            "leftWrist": [-0.2, 0, 0],
+            "rightWrist": [0.2, 0, 0],
+            "fingers": "hook"
+          }
+        },
+        {
+          "time": 1500,
+          "positions": {
+            "leftWrist": [-0.4, 0, 0],
+            "rightWrist": [0.4, 0, 0],
+            "fingers": "hook"
+          }
+        }
+      ]
+    },
+    "goodbye": {
+      "id": "goodbye_asl",
+      "category": "greeting",
+      "description": "Wave goodbye",
+      "duration": 2000,
+      "hand": "right",
+      "keyframes": [
+        {
+          "time": 0,
+          "positions": {
+            "wrist": [0.4, 0, 0],
+            "fingers": "open"
+          }
+        },
+        {
+          "time": 500,
+          "positions": {
+            "wrist": [0.4, 0.05, 0],
+            "fingers": "open"
+          }
+        },
+        {
+          "time": 1000,
+          "positions": {
+            "wrist": [0.4, 0, 0],
+            "fingers": "open"
+          }
+        },
+        {
+          "time": 1500,
+          "positions": {
+            "wrist": [0.4, 0.05, 0],
+            "fingers": "open"
+          }
+        },
+        {
+          "time": 2000,
+          "positions": {
+            "wrist": [0.4, 0, 0],
+            "fingers": "open"
+          }
+        }
+      ]
+    },
+    "please": {
+      "id": "please_asl",
+      "category": "polite",
+      "description": "Please",
+      "duration": 1500,
+      "hand": "right",
+      "keyframes": [
+        {
+          "time": 0,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "open"
+          }
+        },
+        {
+          "time": 750,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "open"
+          }
+        },
+        {
+          "time": 1500,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "open"
+          }
+        }
+      ]
+    },
+    "sorry": {
+      "id": "sorry_asl",
+      "category": "polite",
+      "description": "Sorry",
+      "duration": 1500,
+      "hand": "right",
+      "keyframes": [
+        {
+          "time": 0,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "fist"
+          }
+        },
+        {
+          "time": 750,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "fist"
+          }
+        },
+        {
+          "time": 1500,
+          "positions": {
+            "wrist": [0, 0, 0],
+            "fingers": "fist"
+          }
+        }
+      ]
+    },
+    "help": {
+      "id": "help_asl",
+      "category": "action",
+      "description": "Help",
+      "duration": 1500,
+      "hand": "both",
+      "keyframes": [
+        {
+          "time": 0,
+          "positions": {
+            "leftWrist": [0, -0.2, 0],
+            "rightWrist": [0, 0.2, 0],
+            "fingers": "thumb_up"
+          }
+        },
+        {
+          "time": 750,
+          "positions": {
+            "leftWrist": [0, -0.1, 0],
+            "rightWrist": [0, 0.1, 0],
+            "fingers": "thumb_up"
+          }
+        },
+        {
+          "time": 1500,
+          "positions": {
+            "leftWrist": [0, -0.2, 0],
+            "rightWrist": [0, 0.2, 0],
+            "fingers": "thumb_up"
+          }
+        }
+      ]
+    }
+  }
+}

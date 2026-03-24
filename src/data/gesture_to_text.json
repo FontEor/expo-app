@@ -1,0 +1,171 @@
+{
+  "CSL": {
+    "gesture_mappings": {
+      "thumbs_up": {
+        "text": "你好",
+        "alternatives": ["赞同", "好的"],
+        "category": "greeting"
+      },
+      "thumbs_down": {
+        "text": "不好",
+        "alternatives": ["反对", "不行"],
+        "category": "opinion"
+      },
+      "peace": {
+        "text": "和平",
+        "alternatives": ["胜利", "二"],
+        "category": "concept"
+      },
+      "ok": {
+        "text": "好的",
+        "alternatives": ["没问题", "可以"],
+        "category": "agreement"
+      },
+      "fist": {
+        "text": "拳头",
+        "alternatives": ["力量", "加油"],
+        "category": "action"
+      },
+      "open_palm": {
+        "text": "手掌张开",
+        "alternatives": ["停止", "给"],
+        "category": "action"
+      },
+      "pointing": {
+        "text": "指示",
+        "alternatives": ["那个", "你"],
+        "category": "reference"
+      },
+      "wave": {
+        "text": "再见",
+        "alternatives": ["你好", "打招呼"],
+        "category": "greeting"
+      },
+      "heart": {
+        "text": "爱",
+        "alternatives": ["喜欢", "心"],
+        "category": "emotion"
+      },
+      "rock": {
+        "text": "摇滚",
+        "alternatives": ["我爱你", "厉害"],
+        "category": "expression"
+      }
+    },
+    "finger_spelling": {
+      "A": "阿",
+      "B": "比",
+      "C": "茨",
+      "D": "德",
+      "E": "厄",
+      "F": "艾夫",
+      "G": "格",
+      "H": "哈",
+      "I": "伊",
+      "J": "约",
+      "K": "卡",
+      "L": "艾勒",
+      "M": "艾姆",
+      "N": "艾恩",
+      "O": "奥",
+      "P": "佩",
+      "Q": "库",
+      "R": "艾尔",
+      "S": "艾斯",
+      "T": "特",
+      "U": "乌",
+      "V": "维",
+      "W": "艾乌艾",
+      "X": "艾克斯",
+      "Y": "吾艾",
+      "Z": "茨特"
+    }
+  },
+  "ASL": {
+    "gesture_mappings": {
+      "thumbs_up": {
+        "text": "good",
+        "alternatives": ["yes", "like"],
+        "category": "opinion"
+      },
+      "thumbs_down": {
+        "text": "bad",
+        "alternatives": ["no", "dislike"],
+        "category": "opinion"
+      },
+      "peace": {
+        "text": "peace",
+        "alternatives": ["victory", "two"],
+        "category": "concept"
+      },
+      "ok": {
+        "text": "okay",
+        "alternatives": ["perfect", "good"],
+        "category": "agreement"
+      },
+      "fist": {
+        "text": "fist",
+        "alternatives": ["power", "strength"],
+        "category": "action"
+      },
+      "open_palm": {
+        "text": "stop",
+        "alternatives": ["give", "high five"],
+        "category": "action"
+      },
+      "pointing": {
+        "text": "point",
+        "alternatives": ["that", "you"],
+        "category": "reference"
+      },
+      "wave": {
+        "text": "hello",
+        "alternatives": ["goodbye", "hi"],
+        "category": "greeting"
+      },
+      "heart": {
+        "text": "love",
+        "alternatives": ["like", "heart"],
+        "category": "emotion"
+      },
+      "rock": {
+        "text": "rock",
+        "alternatives": ["I love you", "awesome"],
+        "category": "expression"
+      },
+      "iloveyou": {
+        "text": "I love you",
+        "alternatives": [],
+        "category": "emotion"
+      }
+    },
+    "finger_spelling": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E",
+      "F": "F",
+      "G": "G",
+      "H": "H",
+      "I": "I",
+      "J": "J",
+      "K": "K",
+      "L": "L",
+      "M": "M",
+      "N": "N",
+      "O": "O",
+      "P": "P",
+      "Q": "Q",
+      "R": "R",
+      "S": "S",
+      "T": "T",
+      "U": "U",
+      "V": "V",
+      "W": "W",
+      "X": "X",
+      "Y": "Y",
+      "Z": "Z"
+    }
+  }
+}
